@@ -10,11 +10,3 @@ or
 myPyBullet = PyBullet(config)
 
 ```
-
-# PyBullet API
-
-* [Devices](Devices)
-* [Pushes](Pushes)
-* [Contacts](Contacts)
-* [Me](Me)
-* [OAuth](OAuth)
