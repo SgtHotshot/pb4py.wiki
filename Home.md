@@ -4,15 +4,17 @@ PB4Py is an API for PushBullet written in Python.  It exposes the REST API that 
 
 #Installation
 
-You can use pip or easy_install to install PyBullet. Alternatively you could check out the repo and then use it directly like that but that's only recommended if you are doing development on the project.
+You can use pip or easy_install to install PB4Py. Alternatively you could check out the repo and then use it directly like that but that's only recommended if you are doing development on the project.
 
-# Using PyBullet in your Application
+# Using PB4Py in your Application
 
 ```
-myPyBullet = PyBullet()
+import pb4py
+
+myPB4Py = pb4py.Client()
 
 or
 
-myPyBullet = PyBullet(config)
+myPB4Py = pb4py.Client(config)
 
 ```
