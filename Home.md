@@ -1,6 +1,6 @@
-#Welcome to the PyBullet wiki!
+#Welcome to the PB4Py wiki!
 
-PyBullet is an API for PushBullet written in Python.  It exposes the REST API that PushBullet puts out to python.  It only requires one package outside of the default Python packages and that's the Requests package.  We are using Python 2.7.8 for this project.  
+PB4Py is an API for PushBullet written in Python.  It exposes the REST API that PushBullet puts out to python.  It only requires one package outside of the default Python packages and that's the Requests package.  We are using Python 2.7.8 for this project.  
 
 #Installation
 
